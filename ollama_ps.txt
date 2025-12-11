@@ -1,0 +1,2 @@
+NAME          ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen2.5:7b    845dbda0ea48    4.6 GB    100% CPU     4096       3 minutes from now    
